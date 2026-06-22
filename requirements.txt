@@ -1,0 +1,4 @@
+gspread==6.2.1
+rapidfuzz==3.14.5
+langchain-ollama==1.1.0
+langchain-core==1.4.7
